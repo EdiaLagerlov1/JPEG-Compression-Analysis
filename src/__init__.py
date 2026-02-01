@@ -1,0 +1,1 @@
+"""JPEG Compression Analysis Package"""

@@ -1,0 +1,10 @@
+# JPEG Compression Analysis - Python Dependencies
+
+# Image processing
+Pillow>=10.0.0
+
+# Numerical computing
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
